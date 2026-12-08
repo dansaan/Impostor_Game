@@ -6,13 +6,6 @@
 
 Aplicación móvil de deducción social desarrollada con Flutter como proyecto personal de aprendizaje.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Plataforma-Android-3DDC84?logo=android&logoColor=white)
-![Estado](https://img.shields.io/badge/Estado-Beta-orange)
-![Gemini](https://img.shields.io/badge/IA-Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
-![Fecha](https://img.shields.io/badge/Desarrollo-Diciembre%202025-lightgrey)
-
 </div>
 
 ---
