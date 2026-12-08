@@ -10,6 +10,7 @@ Aplicación móvil de deducción social desarrollada con Flutter como proyecto p
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Plataforma-Android-3DDC84?logo=android&logoColor=white)
 ![Estado](https://img.shields.io/badge/Estado-Beta-orange)
+![Gemini](https://img.shields.io/badge/IA-Google%20Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![Fecha](https://img.shields.io/badge/Desarrollo-Diciembre%202025-lightgrey)
 
 </div>
@@ -50,7 +51,7 @@ El proyecto se encuentra en **fase beta**. La aplicación superó las pruebas ob
 - Gestionar el estado de una aplicación con varias fases mediante **Riverpod**.
 - Estudiar un modelo de **monetización basado en publicidad** integrando **Google AdMob**.
 - Completar el proceso de **preparación para publicación** en Android: icono, pantalla de carga y firma de la aplicación.
-- Explorar el uso de **asistentes de programación basados en IA** (GitHub Copilot) dentro de un flujo de desarrollo real.
+- Explorar el uso de **asistentes de programación basados en IA** (Google Gemini) dentro de un flujo de desarrollo real.
 
 ## Funcionalidades
 
@@ -146,7 +147,7 @@ Para generar una versión *release* firmada es necesario aportar un keystore pro
 
 ## Metodología y uso de IA
 
-Este proyecto se desarrolló con una **gran ayuda de la inteligencia artificial**. Usé **GitHub Copilot** con el modelo premium disponible en diciembre de 2025 a través del plan gratuito para estudiantes de GitHub.
+Este proyecto se desarrolló con una **gran ayuda de la inteligencia artificial**. Usé **Google Gemini**, con el modelo premium disponible en diciembre de 2025 a través de la oferta gratuita de Google para estudiantes.
 
 La IA actuó como guía durante todo el desarrollo:
 
