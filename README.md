@@ -9,7 +9,8 @@ Aplicación móvil de deducción social desarrollada con Flutter como proyecto p
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Plataforma-Android-3DDC84?logo=android&logoColor=white)
-![Estado](https://img.shields.io/badge/Estado-Finalizado-lightgrey)
+![Estado](https://img.shields.io/badge/Estado-Beta-orange)
+![Fecha](https://img.shields.io/badge/Desarrollo-Diciembre%202025-lightgrey)
 
 </div>
 
@@ -18,14 +19,15 @@ Aplicación móvil de deducción social desarrollada con Flutter como proyecto p
 ## Índice
 
 1. [Descripción](#descripción)
-2. [Objetivos del proyecto](#objetivos-del-proyecto)
-3. [Funcionalidades](#funcionalidades)
-4. [Arquitectura y tecnologías](#arquitectura-y-tecnologías)
-5. [Monetización](#monetización)
-6. [Instalación y ejecución](#instalación-y-ejecución)
-7. [Metodología y uso de IA](#metodología-y-uso-de-ia)
-8. [Resultados de aprendizaje](#resultados-de-aprendizaje)
-9. [Limitaciones y trabajo futuro](#limitaciones-y-trabajo-futuro)
+2. [Estado del proyecto](#estado-del-proyecto)
+3. [Objetivos del proyecto](#objetivos-del-proyecto)
+4. [Funcionalidades](#funcionalidades)
+5. [Arquitectura y tecnologías](#arquitectura-y-tecnologías)
+6. [Monetización](#monetización)
+7. [Instalación y ejecución](#instalación-y-ejecución)
+8. [Metodología y uso de IA](#metodología-y-uso-de-ia)
+9. [Resultados de aprendizaje](#resultados-de-aprendizaje)
+10. [Limitaciones y trabajo futuro](#limitaciones-y-trabajo-futuro)
 
 ---
 
@@ -34,6 +36,12 @@ Aplicación móvil de deducción social desarrollada con Flutter como proyecto p
 **Impostor Game** es un juego de deducción social para grupos que se juega pasando un único dispositivo entre los participantes. Al comienzo de cada partida, todos los jugadores reciben la misma palabra secreta salvo uno o varios *impostores*, que reciben una palabra parecida o ninguna. Por turnos, cada jugador describe su palabra y, tras el debate, el grupo vota para expulsar a quien considera el impostor.
 
 El proyecto surgió de una necesidad real: disponer de una versión propia del juego para jugar con amigos. A partir de ahí lo planteé como un ejercicio práctico para aprender a desarrollar una aplicación Android completa, desde la lógica de juego hasta la preparación para su publicación.
+
+Lo desarrollé en **diciembre de 2025** con una ayuda muy importante de la inteligencia artificial, que me guio durante todo el proceso y generó gran parte del código (ver [Metodología y uso de IA](#metodología-y-uso-de-ia)).
+
+## Estado del proyecto
+
+El proyecto se encuentra en **fase beta**. La aplicación superó las pruebas obligatorias que exige Google Play antes de publicar una app, pero finalmente no llegué a lanzarla al público.
 
 ## Objetivos del proyecto
 
@@ -138,13 +146,15 @@ Para generar una versión *release* firmada es necesario aportar un keystore pro
 
 ## Metodología y uso de IA
 
-El desarrollo se realizó con el apoyo de **GitHub Copilot** como asistente de programación. Lo utilicé principalmente para:
+Este proyecto se desarrolló con una **gran ayuda de la inteligencia artificial**. Usé **GitHub Copilot** con el modelo premium disponible en diciembre de 2025 a través del plan gratuito para estudiantes de GitHub.
 
-- Acelerar la escritura de código repetitivo y de configuración.
-- Resolver dudas sobre la API de Flutter y de los paquetes utilizados.
-- Proponer soluciones que después revisé, adapté e integré en la arquitectura del proyecto.
+La IA actuó como guía durante todo el desarrollo:
 
-El objetivo no era delegar el desarrollo, sino aprender a trabajar con estas herramientas de forma crítica: entender el código generado, validarlo y mantener el control sobre el diseño de la aplicación.
+- **Me orientó paso a paso** en la creación de la aplicación, desde la estructura inicial del proyecto hasta su preparación para Google Play.
+- **Generó la mayor parte del código**, a partir de las ideas, reglas y funcionalidades que yo le iba planteando.
+- **Me explicó los conceptos** que no conocía (gestión de estado, integración de AdMob, firma de aplicaciones Android…) y me ayudó a resolver los errores que iban surgiendo.
+
+Mi papel consistió en definir el juego y sus reglas, dirigir el desarrollo, probar la aplicación en partidas reales y decidir qué cambios hacer en cada iteración. Para mí, el proyecto ha sido una forma práctica de aprender a desarrollar una aplicación móvil apoyándome en la IA como herramienta de aprendizaje.
 
 ## Resultados de aprendizaje
 
@@ -153,7 +163,8 @@ El objetivo no era delegar el desarrollo, sino aprender a trabajar con estas her
 - Gestión de estado inmutable con Riverpod.
 - Integración de un SDK de terceros (Google Mobile Ads) y gestión de sus casos de error.
 - Configuración de recursos nativos y firma de aplicaciones Android.
-- Uso de asistentes de IA en un proyecto real.
+- Desarrollo guiado por IA en un proyecto real, de la idea a una versión lista para publicar.
+- Proceso de pruebas previo a la publicación en Google Play.
 
 ## Limitaciones y trabajo futuro
 
@@ -168,5 +179,5 @@ El objetivo no era delegar el desarrollo, sino aprender a trabajar con estas her
 ---
 
 <div align="center">
-<sub>Proyecto personal con fines educativos.</sub>
+<sub>Proyecto personal con fines educativos · Diciembre de 2025</sub>
 </div>
