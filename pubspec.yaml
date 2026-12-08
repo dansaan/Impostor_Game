@@ -1,0 +1,62 @@
+name: impostor_game
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  flutter_animate: ^4.5.2
+  google_fonts: ^6.3.3
+  
+  # Utilities
+  uuid: ^4.5.2
+  equatable: ^2.0.7
+
+  # Ads & Urls
+  google_mobile_ads: ^5.2.0
+  url_launcher: ^6.3.0
+  change_app_package_name: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+  # Iconos de la App
+  flutter_launcher_icons: ^0.13.1
+  
+  # Pantalla de Carga (Splash) - ¡NUEVO!
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+# --- CONFIGURACIÓN DE ICONOS DE LA APP ---
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/icon/icon.png"
+  min_sdk_android: 21
+
+# --- CONFIGURACIÓN DE PANTALLA DE CARGA (SPLASH) ---
+flutter_native_splash:
+  # Color de fondo Cyberpunk (el mismo de tu app)
+  color: "#050511"
+  # Imagen del centro (tu icono)
+  image: assets/icon/icon.png
+  
+  # Ajustes para Android 12+
+  android_12:
+    icon_background_color: "#050511"
+    image: assets/icon/icon.png
+  
+  fullscreen: true
