@@ -47,7 +47,7 @@ También quise aprender **cómo se monetiza una app**, así que integré **Googl
 ## ✨ Características
 
 - 👫 **Mínimo 3 jugadores**, sin límite práctico: añade y quita nombres fácilmente.
-- 🕵️‍♂️ **Uno o varios impostores** por partida.
+- 🕵️‍♂️ **Uno o varios impostores** por partida (hasta la mitad de los jugadores).
 - 💡 **Pista opcional para el impostor**: con palabra falsa parecida o sin ninguna pista.
 - 🗂️ **Casi 500 parejas de palabras** repartidas en 5 categorías:
 
