@@ -1,118 +1,131 @@
 <div align="center">
 
-<img src="assets/icon/icon.png" alt="Impostor Game" width="140" />
+<img src="assets/icon/icon.png" alt="Impostor Game" width="120" />
 
-# 🕵️ Impostor Game
+# Impostor Game
 
-**Un juego de deducción social para jugar con los colegas pasándose un solo móvil.**
+Aplicación móvil de deducción social desarrollada con Flutter como proyecto personal de aprendizaje.
 
-¿Quién de vosotros no conoce la palabra secreta? Descríbela, sospecha, vota… y expulsa al impostor.
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![AdMob](https://img.shields.io/badge/Google%20AdMob-EA4335?style=for-the-badge&logo=googleads&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Plataforma-Android-3DDC84?logo=android&logoColor=white)
+![Estado](https://img.shields.io/badge/Estado-Finalizado-lightgrey)
 
 </div>
 
 ---
 
-## 📖 Sobre el proyecto
+## Índice
 
-Este proyecto nació con dos objetivos muy claros:
-
-1. 🎉 **Tener nuestro propio juego del impostor** para echar partidas con mis colegas en quedadas, sin depender de apps llenas de cosas que no usábamos.
-2. 📚 **Aprender desarrollo de apps Android de verdad**, de principio a fin: desde la lógica del juego hasta dejar la app lista para publicar.
-
-Lo desarrollé con la ayuda de **GitHub Copilot** como compañero de programación, usándolo para avanzar más rápido, resolver dudas y entender conceptos nuevos sobre la marcha.
-
-También quise aprender **cómo se monetiza una app**, así que integré **Google AdMob** (banners e intersticiales) para ver en la práctica cómo funcionan los anuncios en una app móvil.
-
----
-
-## 🎮 Cómo se juega
-
-| Paso | |
-|:---:|---|
-| 📱 | **Pasad el móvil** de uno en uno: cada jugador ve su palabra secreta en privado. |
-| 👥 | Los **Tripulantes** comparten la misma palabra. |
-| 🕵️ | El **Impostor** recibe una palabra parecida pero falsa *(modo fácil)* o **ninguna** *(modo difícil)*. |
-| 🗣️ | Por turnos, cada uno **describe su palabra** sin ser demasiado obvio. La app elige al azar quién empieza. |
-| 🗳️ | **Votad** a quien creáis que es el impostor y expulsadlo. |
-| 🏆 | Ganan los Tripulantes si echan a todos los impostores. Gana el Impostor si iguala en número a los Tripulantes. |
+1. [Descripción](#descripción)
+2. [Objetivos del proyecto](#objetivos-del-proyecto)
+3. [Funcionalidades](#funcionalidades)
+4. [Arquitectura y tecnologías](#arquitectura-y-tecnologías)
+5. [Monetización](#monetización)
+6. [Instalación y ejecución](#instalación-y-ejecución)
+7. [Metodología y uso de IA](#metodología-y-uso-de-ia)
+8. [Resultados de aprendizaje](#resultados-de-aprendizaje)
+9. [Limitaciones y trabajo futuro](#limitaciones-y-trabajo-futuro)
 
 ---
 
-## ✨ Características
+## Descripción
 
-- 👫 **Mínimo 3 jugadores**, sin límite práctico: añade y quita nombres fácilmente.
-- 🕵️‍♂️ **Uno o varios impostores** por partida (hasta la mitad de los jugadores).
-- 💡 **Pista opcional para el impostor**: con palabra falsa parecida o sin ninguna pista.
-- 🗂️ **Casi 500 parejas de palabras** repartidas en 5 categorías:
+**Impostor Game** es un juego de deducción social para grupos que se juega pasando un único dispositivo entre los participantes. Al comienzo de cada partida, todos los jugadores reciben la misma palabra secreta salvo uno o varios *impostores*, que reciben una palabra parecida o ninguna. Por turnos, cada jugador describe su palabra y, tras el debate, el grupo vota para expulsar a quien considera el impostor.
 
-  | 🐾 Animales | 🍕 Comida | ⚽ Deportes | 🎮 Games | 📺 Streamers |
-  |:---:|:---:|:---:|:---:|:---:|
-  | 100 | 100 | 100 | 90 | 100 |
+El proyecto surgió de una necesidad real: disponer de una versión propia del juego para jugar con amigos. A partir de ahí lo planteé como un ejercicio práctico para aprender a desarrollar una aplicación Android completa, desde la lógica de juego hasta la preparación para su publicación.
 
-  …y un modo **Aleatorio** que mezcla todas.
-- 🔁 **Varias rondas de votación** hasta que haya un ganador.
-- 🌌 **Estética cyberpunk** con animaciones, fuentes de Google Fonts y vibración háptica.
-- 🚀 **Icono y pantalla de carga propios** generados automáticamente.
+## Objetivos del proyecto
 
----
+- Desarrollar una aplicación móvil funcional de principio a fin con **Flutter** y **Dart**.
+- Aplicar una **arquitectura por capas** que separe datos, lógica de negocio e interfaz.
+- Gestionar el estado de una aplicación con varias fases mediante **Riverpod**.
+- Estudiar un modelo de **monetización basado en publicidad** integrando **Google AdMob**.
+- Completar el proceso de **preparación para publicación** en Android: icono, pantalla de carga y firma de la aplicación.
+- Explorar el uso de **asistentes de programación basados en IA** (GitHub Copilot) dentro de un flujo de desarrollo real.
 
-## 💰 Monetización con Google AdMob
+## Funcionalidades
 
-Una de las cosas que más quería aprender era cómo se integran los anuncios en una app real:
+**Configuración de la partida**
+- Registro de jugadores (mínimo 3).
+- Número de impostores configurable, limitado a la mitad de los jugadores.
+- Dos niveles de dificultad: el impostor recibe una palabra falsa relacionada (*fácil*) o ninguna pista (*difícil*).
+- Selección de categoría temática o modo aleatorio.
 
-- **Banner** en la pantalla principal (`lib/ui/common/banner_ad_widget.dart`).
-- **Anuncio intersticial** al terminar la partida (`lib/ui/common/ad_helper.dart`).
-  - Se **precarga en segundo plano** durante la votación para que no haya esperas.
-  - Si no ha cargado a tiempo o falla, la partida **continúa sin bloquear al jugador**.
+**Contenido**
 
-> ℹ️ El repositorio usa los **IDs de prueba oficiales de Google**, así que no genera ingresos reales y es seguro para desarrollar.
+Banco de aproximadamente 490 parejas de palabras (palabra real / palabra del impostor) organizadas en cinco categorías:
 
----
+| Categoría | Parejas |
+|---|:---:|
+| Animales | 100 |
+| Comida | 100 |
+| Deportes | 100 |
+| Videojuegos | 90 |
+| Streamers | 100 |
 
-## 🛠️ Tecnologías
+**Desarrollo de la partida**
+- Revelación privada del rol a cada jugador por turnos.
+- Selección aleatoria del jugador que inicia la ronda de descripciones.
+- Sistema de votación con múltiples rondas hasta que se cumple una condición de victoria:
+  - Ganan los **tripulantes** si se expulsa a todos los impostores.
+  - Gana el **impostor** si el número de impostores iguala al de tripulantes.
 
-| Herramienta | Para qué |
+## Arquitectura y tecnologías
+
+### Stack
+
+| Componente | Tecnología |
 |---|---|
-| [Flutter](https://flutter.dev) + Dart | Framework de la app |
-| [Riverpod](https://riverpod.dev) | Gestión del estado de la partida |
-| [flutter_animate](https://pub.dev/packages/flutter_animate) | Animaciones |
-| [google_fonts](https://pub.dev/packages/google_fonts) | Tipografías |
-| [google_mobile_ads](https://pub.dev/packages/google_mobile_ads) | Anuncios de AdMob |
-| [url_launcher](https://pub.dev/packages/url_launcher) | Abrir la ficha de la tienda para valorar la app |
-| [flutter_launcher_icons](https://pub.dev/packages/flutter_launcher_icons) / [flutter_native_splash](https://pub.dev/packages/flutter_native_splash) | Icono y pantalla de carga |
-| GitHub Copilot | Asistente de programación durante todo el desarrollo |
+| Framework | Flutter (Dart SDK `^3.10.4`) |
+| Gestión de estado | `flutter_riverpod` |
+| Interfaz y animaciones | `flutter_animate`, `google_fonts` |
+| Publicidad | `google_mobile_ads` (Google AdMob) |
+| Utilidades | `uuid`, `equatable`, `url_launcher` |
+| Recursos nativos | `flutter_launcher_icons`, `flutter_native_splash` |
 
----
-
-## 📂 Estructura del proyecto
+### Estructura del código
 
 ```
 lib/
-├── main.dart                  # Punto de entrada (inicializa AdMob)
+├── main.dart                  Punto de entrada e inicialización del SDK de anuncios
 ├── config/
-│   ├── router/                # Navegación entre pantallas
-│   └── theme/                 # Colores y estilo cyberpunk
+│   ├── router/                Navegación entre pantallas
+│   └── theme/                 Tema visual de la aplicación
 ├── data/
-│   └── word_repository.dart   # Banco de palabras por categoría
+│   └── word_repository.dart   Repositorio del banco de palabras
 ├── logic/
-│   └── game_provider.dart     # Reglas y estado del juego (Riverpod)
-├── models/                    # Player y TopicPair
+│   └── game_provider.dart     Estado y reglas del juego
+├── models/                    Entidades del dominio (Player, TopicPair)
 └── ui/
-    ├── common/                # Widgets reutilizables y anuncios
-    └── screens/               # Inicio, revelar rol, votación y resultados
+    ├── common/                Componentes reutilizables y gestión de anuncios
+    └── screens/               Pantallas de la aplicación
 ```
 
----
+### Modelo de estado
 
-## 🚀 Ejecutarlo en local
+La lógica del juego está centralizada en un `StateNotifier` de Riverpod (`GameNotifier`) que modela la partida como una máquina de estados con las siguientes fases:
 
-Necesitas tener instalado el [SDK de Flutter](https://docs.flutter.dev/get-started/install) (Dart `^3.10.4`).
+```
+setup → reveal → voting ⇄ roundResult → end
+```
+
+Cada transición se produce mediante un método explícito (`startGame`, `nextTurn`, `voteOut`, `continueGame`, `resetGame`), y el estado es inmutable (`copyWith` + `Equatable`). Así, la interfaz solo refleja el estado y no contiene reglas de juego.
+
+## Monetización
+
+Uno de los objetivos del proyecto era entender cómo se integra la publicidad en una aplicación móvil y cómo afecta a la experiencia de usuario. Se implementaron dos formatos de AdMob:
+
+- **Banner** en la pantalla principal (`lib/ui/common/banner_ad_widget.dart`).
+- **Anuncio intersticial** al finalizar la partida (`lib/ui/common/ad_helper.dart`). Para no interrumpir el juego:
+  - El anuncio se **precarga** durante la fase de votación.
+  - Si no está disponible o falla al mostrarse, la aplicación **continúa sin bloquear** al usuario.
+
+> **Nota:** el código utiliza los identificadores de prueba oficiales de Google, por lo que no genera ingresos reales.
+
+## Instalación y ejecución
+
+**Requisitos:** [Flutter SDK](https://docs.flutter.dev/get-started/install) y un dispositivo o emulador Android.
 
 ```bash
 git clone https://github.com/dansaan/Impostor_Game.git
@@ -121,22 +134,39 @@ flutter pub get
 flutter run
 ```
 
-> 🔐 Para generar un APK/AAB de **release** firmado necesitas tu propio `android/key.properties` y tu keystore. No están en el repositorio a propósito.
+Para generar una versión *release* firmada es necesario aportar un keystore propio y el fichero `android/key.properties`. Por motivos de seguridad, ninguno de los dos se incluye en el repositorio.
 
----
+## Metodología y uso de IA
 
-## 🧠 Qué he aprendido
+El desarrollo se realizó con el apoyo de **GitHub Copilot** como asistente de programación. Lo utilicé principalmente para:
 
-- Estructurar una app Flutter por capas (datos, lógica, UI).
-- Gestionar el estado de un juego por fases con **Riverpod**.
-- Integrar **AdMob**: banners, intersticiales, precarga y manejo de errores.
-- Personalizar **icono, splash screen y firma** de una app Android para publicarla.
-- Programar junto a una IA como **GitHub Copilot** sin dejar de entender lo que hace cada parte del código.
+- Acelerar la escritura de código repetitivo y de configuración.
+- Resolver dudas sobre la API de Flutter y de los paquetes utilizados.
+- Proponer soluciones que después revisé, adapté e integré en la arquitectura del proyecto.
+
+El objetivo no era delegar el desarrollo, sino aprender a trabajar con estas herramientas de forma crítica: entender el código generado, validarlo y mantener el control sobre el diseño de la aplicación.
+
+## Resultados de aprendizaje
+
+- Ciclo completo de desarrollo de una aplicación móvil con Flutter.
+- Diseño de una arquitectura por capas y separación de responsabilidades.
+- Gestión de estado inmutable con Riverpod.
+- Integración de un SDK de terceros (Google Mobile Ads) y gestión de sus casos de error.
+- Configuración de recursos nativos y firma de aplicaciones Android.
+- Uso de asistentes de IA en un proyecto real.
+
+## Limitaciones y trabajo futuro
+
+- La cobertura de pruebas es mínima: solo hay un test de arranque, sin pruebas unitarias de la lógica del juego.
+- El contenido está solo en español y almacenado en el código, sin posibilidad de ampliarlo desde la app.
+- Posibles mejoras:
+  - Categorías personalizadas creadas por los jugadores.
+  - Temporizador para las rondas de descripción.
+  - Internacionalización.
+  - Persistencia de los jugadores entre sesiones.
 
 ---
 
 <div align="center">
-
-Hecho con ☕ y muchas partidas de prueba con los colegas.
-
+<sub>Proyecto personal con fines educativos.</sub>
 </div>
